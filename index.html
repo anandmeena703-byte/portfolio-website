@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f6f9;
+      color:#333;
+      line-height:1.6;
+    }
+
+    .container{
+      width:90%;
+      max-width:1000px;
+      margin:auto;
+    }
+
+    header{
+      background:#1f2937;
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+    }
+
+    header h1{
+      font-size:48px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:20px;
+      color:#d1d5db;
+    }
+
+    section{
+      background:white;
+      margin:30px 0;
+      padding:40px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    h2{
+      margin-bottom:20px;
+      color:#111827;
+      border-bottom:3px solid #2563eb;
+      display:inline-block;
+      padding-bottom:5px;
+    }
+
+    .skills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:15px;
+      margin-top:20px;
+    }
+
+    .skill{
+      background:#2563eb;
+      color:white;
+      padding:10px 18px;
+      border-radius:25px;
+      font-size:15px;
+    }
+
+    .contact p{
+      margin:10px 0;
+      font-size:18px;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      color:#666;
+    }
+
+    @media(max-width:600px){
+      header h1{
+        font-size:36px;
+      }
+
+      section{
+        padding:25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="container">
+      <h1>Anand Meena</h1>
+      <p>B.Tech CSIT Student | Aspiring Web Developer</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- About Me Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hello! I am Anand Meena, a Computer Science Engineering student
+        passionate about technology, web development, and learning new skills.
+        I enjoy building clean and user-friendly websites and continuously
+        improving my coding abilities.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Java</div>
+        <div class="skill">C++</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Problem Solving</div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+
+      <p>Email: anandmeena703@gmail.com</p>
+      <p>Phone: +91 6261898731</p>
+      <p>Location: Indore Madhya Pradesh, India</p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Anand Meena | Personal Portfolio</p>
+  </footer>
+
+</body>
+</html>
